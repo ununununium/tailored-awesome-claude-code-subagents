@@ -12,26 +12,29 @@ cp -r tools/subagent-catalog ~/.claude/commands/
 
 ## Usage
 
-| Command | Description |
-|---------|-------------|
-| `/subagent-catalog:search <query>` | Find agents by name, description, or category |
-| `/subagent-catalog:fetch <name>` | Get full agent definition |
-| `/subagent-catalog:list` | Browse all categories |
-| `/subagent-catalog:invalidate` | Clear cache (add `--fetch` to refresh immediately) |
+| Command                            | Description                                        |
+| ---------------------------------- | -------------------------------------------------- |
+| `/subagent-catalog:search <query>` | Find agents by name, description, or category      |
+| `/subagent-catalog:fetch <name>`   | Get full agent definition                          |
+| `/subagent-catalog:list`           | Browse all categories                              |
+| `/subagent-catalog:invalidate`     | Clear cache (add `--fetch` to refresh immediately) |
 
 ## Examples
 
 **Find security-related agents:**
+
 ```
 /subagent-catalog:search security
 ```
 
 **Get the code-reviewer definition:**
+
 ```
 /subagent-catalog:fetch code-reviewer
 ```
 
 **Browse all available agents:**
+
 ```
 /subagent-catalog:list
 ```
@@ -51,8 +54,8 @@ cp -r tools/subagent-catalog ~/.claude/commands/
 
 ## Troubleshooting
 
-| Issue | Fix |
-|-------|-----|
-| Stale results | `/subagent-catalog:invalidate --fetch` |
-| Network error | Check connection, retry |
+| Issue           | Fix                                             |
+| --------------- | ----------------------------------------------- |
+| Stale results   | `/subagent-catalog:invalidate --fetch`          |
+| Network error   | Check connection, retry                         |
 | Agent not found | `/subagent-catalog:search <partial-name>` first |

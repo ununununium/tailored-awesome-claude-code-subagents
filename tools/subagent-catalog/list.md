@@ -1,6 +1,6 @@
 ---
 name: list
-description: "List all categories and agents in the subagent catalog. Use when user wants to see everything available or browse the full catalog."
+description: 'List all categories and agents in the subagent catalog. Use when user wants to see everything available or browse the full catalog.'
 ---
 
 # Subagent Catalog - List

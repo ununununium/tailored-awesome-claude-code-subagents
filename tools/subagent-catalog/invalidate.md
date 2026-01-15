@@ -1,6 +1,6 @@
 ---
 name: invalidate
-description: "Invalidate the subagent-catalog cache. Use when results seem stale or user explicitly asks to refresh or clear cache."
+description: 'Invalidate the subagent-catalog cache. Use when results seem stale or user explicitly asks to refresh or clear cache.'
 ---
 
 # Subagent Catalog - Invalidate
@@ -37,6 +37,7 @@ subagent_catalog_refresh_cache
 ### Step 3: Confirm
 
 Report the result:
+
 - If invalidated only: "cache invalidated. next search/fetch will pull fresh data."
 - If refreshed: "cache invalidated and refreshed with latest catalog."
 

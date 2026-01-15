@@ -63,9 +63,9 @@ Format for main README: `- [**agent-name**](path/to/agent.md) - Brief descriptio
 
 ## Subagent Storage in Claude Code
 
-| Type | Path | Scope |
-|------|------|-------|
-| Project | `.claude/agents/` | Current project only |
-| Global | `~/.claude/agents/` | All projects |
+| Type    | Path                | Scope                |
+| ------- | ------------------- | -------------------- |
+| Project | `.claude/agents/`   | Current project only |
+| Global  | `~/.claude/agents/` | All projects         |
 
 Project subagents take precedence over global ones with the same name.

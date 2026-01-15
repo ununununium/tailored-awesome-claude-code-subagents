@@ -1,6 +1,6 @@
 ---
 name: fetch
-description: "Fetch full subagent definition from catalog. Use when user wants to get, download, view, or use a specific subagent."
+description: 'Fetch full subagent definition from catalog. Use when user wants to get, download, view, or use a specific subagent.'
 ---
 
 # Subagent Catalog - Fetch
@@ -37,6 +37,7 @@ Expert code reviewer specializing in code quality, security vulnerabilities...
 ### Progress checklist
 
 Copy and track:
+
 - [ ] Step 1: Resolve agent path from catalog
 - [ ] Step 2: Fetch full definition
 - [ ] Step 3: Display and offer options
@@ -69,14 +70,15 @@ fi
 ### Step 3: Display and offer options
 
 Show the definition with frontmatter parsed, then offer:
+
 1. save locally (`~/.claude/agents/<name>.md`)
 2. customize for project
 3. spawn as Task
 
 ### Error handling
 
-| error | suggestion |
-|-------|------------|
-| not found | run `/subagent-catalog:search <partial>` |
-| multiple matches | list them, ask user to specify |
-| network error | check connection, retry |
+| error            | suggestion                               |
+| ---------------- | ---------------------------------------- |
+| not found        | run `/subagent-catalog:search <partial>` |
+| multiple matches | list them, ask user to specify           |
+| network error    | check connection, retry                  |

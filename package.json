@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@anthropic-ai/claude-code": "^2.1.7",
+    "prettier": "^3.8.0",
+    "prettier-plugin-toml": "^2.0.6"
+  }
+}

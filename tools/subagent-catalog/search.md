@@ -1,6 +1,6 @@
 ---
 name: search
-description: "Search the awesome-claude-code-subagents catalog. Use when user wants to find, discover, or browse available subagents by name, category, or capability."
+description: 'Search the awesome-claude-code-subagents catalog. Use when user wants to find, discover, or browse available subagents by name, category, or capability.'
 ---
 
 # Subagent Catalog - Search
@@ -35,6 +35,7 @@ cat "$SUBAGENT_CATALOG_CACHE_FILE"
 ### Step 2: Match and return
 
 Search the catalog content for matches (case-insensitive substring):
+
 - agent names
 - descriptions
 - category names
@@ -49,10 +50,10 @@ Format each match as a table row with GitHub link.
 
 ## Query examples
 
-| query | matches |
-|-------|---------|
-| `kubernetes` | kubernetes-specialist, devops-engineer |
-| `security` | security-engineer, security-auditor, penetration-tester |
-| `python` | python-pro, django-developer |
-| `review` | code-reviewer, architect-reviewer |
-| `infrastructure` | entire category 03 |
+| query            | matches                                                 |
+| ---------------- | ------------------------------------------------------- |
+| `kubernetes`     | kubernetes-specialist, devops-engineer                  |
+| `security`       | security-engineer, security-auditor, penetration-tester |
+| `python`         | python-pro, django-developer                            |
+| `review`         | code-reviewer, architect-reviewer                       |
+| `infrastructure` | entire category 03                                      |

@@ -20,12 +20,11 @@
     
 </div>
 
-
-# Awesome Claude Code Subagents 
+# Awesome Claude Code Subagents
 
 ## What is this?
 
-This repository serves as the definitive collection of Claude Code subagents - specialized AI assitants designed for specific development tasks. 
+This repository serves as the definitive collection of Claude Code subagents - specialized AI assitants designed for specific development tasks.
 
 ## Installation
 
@@ -37,6 +36,7 @@ claude plugin install <plugin-name>
 ```
 
 Examples:
+
 ```bash
 claude plugin install voltagent-lang    # Language specialists
 claude plugin install voltagent-infra   # Infrastructure & DevOps
@@ -55,25 +55,31 @@ See [Categories](#-categories) below for all available plugins.
 3. Customize based on your project requirements
 
 ### Option 2: Interactive Installer
+
 ```bash
 git clone https://github.com/VoltAgent/awesome-claude-code-subagents.git
 cd awesome-claude-code-subagents
 ./install-agents.sh
 ```
+
 This interactive script lets you browse categories, select agents, and install/uninstall them with a single command.
 
 ### Option 3: Standalone Installer (no clone required)
+
 ```bash
 curl -sO https://raw.githubusercontent.com/VoltAgent/awesome-claude-code-subagents/main/install-agents.sh
 chmod +x install-agents.sh
 ./install-agents.sh
 ```
+
 Downloads agents directly from GitHub without cloning the repository. Requires `curl`.
 
 ### Option 4: Agent Installer (use Claude Code to install agents)
+
 ```bash
 curl -s https://raw.githubusercontent.com/VoltAgent/awesome-claude-code-subagents/main/categories/09-meta-orchestration/agent-installer.md -o ~/.claude/agents/agent-installer.md
 ```
+
 Then in Claude Code: "Use the agent-installer to show me available categories" or "Find PHP agents and install php-pro globally".
 
 <br />
@@ -82,10 +88,10 @@ Then in Claude Code: "Use the agent-installer to show me available categories" o
 <img width="3082" height="592" alt="cta" src="https://github.com/user-attachments/assets/313a9758-6850-426f-aff7-eadb611320e8" />
 </a>
 
-
 ## 📚 Categories
 
 ### [01. Core Development](categories/01-core-development/)
+
 **Plugin:** `voltagent-core-dev`
 
 Essential development subagents for everyday coding tasks.
@@ -103,9 +109,11 @@ Essential development subagents for everyday coding tasks.
 - [**wordpress-master**](categories/08-business-product/wordpress-master.md) - WordPress development and optimization expert
 
 ### [02. Language Specialists](categories/02-language-specialists/)
+
 **Plugin:** `voltagent-lang`
 
 Language-specific experts with deep framework knowledge.
+
 - [**typescript-pro**](categories/02-language-specialists/typescript-pro.md) - TypeScript specialist
 - [**sql-pro**](categories/02-language-specialists/sql-pro.md) - Database query expert
 - [**swift-expert**](categories/02-language-specialists/swift-expert.md) - iOS and macOS specialist
@@ -133,8 +141,8 @@ Language-specific experts with deep framework knowledge.
 - [**rust-engineer**](categories/02-language-specialists/rust-engineer.md) - Systems programming expert
 - [**spring-boot-engineer**](categories/02-language-specialists/spring-boot-engineer.md) - Spring Boot 3+ microservices expert
 
-
 ### [03. Infrastructure](categories/03-infrastructure/)
+
 **Plugin:** `voltagent-infra`
 
 DevOps, cloud, and deployment specialists.
@@ -155,6 +163,7 @@ DevOps, cloud, and deployment specialists.
 - [**windows-infra-admin**](categories/03-infrastructure/windows-infra-admin.md) - Active Directory, DNS, DHCP, and GPO automation specialist
 
 ### [04. Quality & Security](categories/04-quality-security/)
+
 **Plugin:** `voltagent-qa-sec`
 
 Testing, security, and code quality experts.
@@ -175,6 +184,7 @@ Testing, security, and code quality experts.
 - [**test-automator**](categories/04-quality-security/test-automator.md) - Test automation framework expert
 
 ### [05. Data & AI](categories/05-data-ai/)
+
 **Plugin:** `voltagent-data-ai`
 
 Data engineering, ML, and AI specialists.
@@ -193,6 +203,7 @@ Data engineering, ML, and AI specialists.
 - [**prompt-engineer**](categories/05-data-ai/prompt-engineer.md) - Prompt optimization specialist
 
 ### [06. Developer Experience](categories/06-developer-experience/)
+
 **Plugin:** `voltagent-dev-exp`
 
 Tooling and developer productivity experts.
@@ -212,6 +223,7 @@ Tooling and developer productivity experts.
 - [**tooling-engineer**](categories/06-developer-experience/tooling-engineer.md) - Developer tooling specialist
 
 ### [07. Specialized Domains](categories/07-specialized-domains/)
+
 **Plugin:** `voltagent-domains`
 
 Domain-specific technology experts.
@@ -230,6 +242,7 @@ Domain-specific technology experts.
 - [**seo-specialist**](categories/07-specialized-domains/seo-specialist.md) - Search engine optimization expert
 
 ### [08. Business & Product](categories/08-business-product/)
+
 **Plugin:** `voltagent-biz`
 
 Product management and business analysis.
@@ -246,6 +259,7 @@ Product management and business analysis.
 - [**ux-researcher**](categories/08-business-product/ux-researcher.md) - User research expert
 
 ### [09. Meta & Orchestration](categories/09-meta-orchestration/)
+
 **Plugin:** `voltagent-meta`
 
 Agent coordination and meta-programming.
@@ -263,6 +277,7 @@ Agent coordination and meta-programming.
 - [**workflow-orchestrator**](categories/09-meta-orchestration/workflow-orchestrator.md) - Complex workflow automation
 
 ### [10. Research & Analysis](categories/10-research-analysis/)
+
 **Plugin:** `voltagent-research`
 
 Research, search, and analysis specialists.
@@ -302,11 +317,13 @@ You can configure each subagent with specific tool access rights, enabling fine-
 ### Getting Started with Subagents
 
 **1. Access the Subagent Manager**
+
 ```bash
 /agents
 ```
 
 **2. Create Your Subagent**
+
 - Choose between project-specific or global subagents
 - Let Claude generate an initial version, then refine it to your needs
 - Provide detailed descriptions of the subagent's purpose and activation triggers
@@ -315,24 +332,24 @@ You can configure each subagent with specific tool access rights, enabling fine-
 
 **3. Deploy and Utilize**
 Your subagent becomes immediately available. Claude Code will automatically engage it when suitable, or you can explicitly request its help:
+
 ```
 > Have the code-reviewer subagent analyze my latest commits
 ```
 
 ### Subagent Storage Locations
 
-| Type | Path | Availability | Precedence |
-|------|------|--------------|------------|
-| Project Subagents | `.claude/agents/` | Current project only | Higher |
-| Global Subagents | `~/.claude/agents/` | All projects | Lower |
+| Type              | Path                | Availability         | Precedence |
+| ----------------- | ------------------- | -------------------- | ---------- |
+| Project Subagents | `.claude/agents/`   | Current project only | Higher     |
+| Global Subagents  | `~/.claude/agents/` | All projects         | Lower      |
 
 Note: When naming conflicts occur, project-specific subagents override global ones.
-
-
 
 ## 🛠️ How to Use Subagents
 
 ### Setting Up in Claude Code
+
 1. Place subagent files in `.claude/agents/` within your project
 2. Claude Code automatically detects and loads the subagents
 3. Invoke them naturally in conversation or let Claude decide when to use them
@@ -340,24 +357,29 @@ Note: When naming conflicts occur, project-specific subagents override global on
 ### Creating New Subagents - Step by Step
 
 **Step 1: Launch the Agent Interface**
+
 ```bash
 /agents
 ```
 
 **Step 2: Choose "Create New Agent"**
+
 - Decide on project-level (current project) or user-level (all projects) scope
 
 **Step 3: Configure Your Agent**
+
 - **Recommended approach**: Let Claude draft an initial version, then customize
-- Write a comprehensive description of the agent's role and activation scenarios  
+- Write a comprehensive description of the agent's role and activation scenarios
 - Grant specific tool permissions (or leave blank for full access)
 - Browse available tools through the interface for easy selection
 - Edit the system prompt directly by pressing `e` for advanced customization
 
 **Step 4: Save and Start Using**
+
 - Your agent is instantly ready for use
 - Claude automatically delegates appropriate tasks to it
 - Or manually invoke it:
+
 ```
 > Ask the code-reviewer agent to examine my pull request
 ```
@@ -387,6 +409,7 @@ Structured implementation phases...
 ### Tool Assignment Philosophy
 
 Each subagent's `tools` field specifies Claude Code built-in tools, optimized for their role:
+
 - **Read-only agents** (reviewers, auditors): `Read, Grep, Glob` - analyze without modifying
 - **Research agents** (analysts, researchers): `Read, Grep, Glob, WebFetch, WebSearch` - gather information
 - **Code writers** (developers, engineers): `Read, Write, Edit, Bash, Glob, Grep` - create and execute
@@ -397,16 +420,18 @@ Each agent has minimal necessary permissions. You can extend agents by adding MC
 ## 🧰 Tools
 
 ### [subagent-catalog](tools/subagent-catalog/)
+
 Claude Code skill for browsing and fetching subagents from this catalog.
 
-| Command | Description |
-|---------|-------------|
+| Command                            | Description                                   |
+| ---------------------------------- | --------------------------------------------- |
 | `/subagent-catalog:search <query>` | Find agents by name, description, or category |
-| `/subagent-catalog:fetch <name>` | Get full agent definition |
-| `/subagent-catalog:list` | Browse all categories |
-| `/subagent-catalog:invalidate` | Refresh cache |
+| `/subagent-catalog:fetch <name>`   | Get full agent definition                     |
+| `/subagent-catalog:list`           | Browse all categories                         |
+| `/subagent-catalog:invalidate`     | Refresh cache                                 |
 
 **Installation:**
+
 ```bash
 cp -r tools/subagent-catalog ~/.claude/commands/
 ```
@@ -433,8 +458,8 @@ This repository is maintained by the [VoltAgent](https://github.com/voltagent/vo
 
 MIT License - see [LICENSE](LICENSE)
 
-* This repository provides example subagents and guidelines only.
-They are not security-audited and should be reviewed before production use.
+- This repository provides example subagents and guidelines only.
+  They are not security-audited and should be reviewed before production use.
 
 ## 🔗 Related Resources
 
