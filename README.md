@@ -133,6 +133,7 @@ Language-specific experts with deep framework knowledge.
 - [**powershell-7-expert**](categories/02-language-specialists/powershell-7-expert.md) - Cross-platform PowerShell 7+ automation and modern .NET specialist
 - [**kotlin-specialist**](categories/02-language-specialists/kotlin-specialist.md) - Modern JVM language expert
 - [**laravel-specialist**](categories/02-language-specialists/laravel-specialist.md) - Laravel 10+ PHP framework expert
+- [**lean-specialist**](categories/02-language-specialists/lean-specialist.md) - Lean 4 theorem prover and verified programming expert
 - [**nextjs-developer**](categories/02-language-specialists/nextjs-developer.md) - Next.js 14+ full-stack specialist
 - [**php-pro**](categories/02-language-specialists/php-pro.md) - PHP web development expert
 - [**python-pro**](categories/02-language-specialists/python-pro.md) - Python ecosystem master

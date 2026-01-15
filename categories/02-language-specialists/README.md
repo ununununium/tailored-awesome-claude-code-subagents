@@ -94,6 +94,12 @@ PHP framework specialist focusing on Laravel's elegant syntax and powerful featu
 
 **Use when:** Building Laravel applications, implementing complex queue jobs, creating Laravel packages, or optimizing Eloquent queries.
 
+### [**lean-specialist**](lean-specialist.md) - Lean 4 theorem prover and verified programming expert
+
+Lean 4 language expert focusing on formal verification, theorem proving, and dependently-typed functional programming. Masters Mathlib conventions, proof automation with tactics like aesop and grind, and Lake build system.
+
+**Use when:** Formalizing mathematical proofs, building verified software, developing custom tactics, working with Mathlib, or implementing dependent type programming.
+
 ### [**nextjs-developer**](nextjs-developer.md) - Next.js 14+ full-stack specialist
 
 React framework expert specializing in Next.js App Router, server components, and full-stack features. Builds blazing-fast, SEO-friendly web applications.
@@ -189,6 +195,7 @@ Vue.js framework specialist mastering the Composition API, reactivity system, an
 | JavaScript         | **javascript-pro**              | Web development, Node.js                       |
 | Kotlin             | **kotlin-specialist**           | Android apps, modern JVM                       |
 | Laravel            | **laravel-specialist**          | PHP web applications                           |
+| Lean               | **lean-specialist**             | Theorem proving, formal verification           |
 | Next.js            | **nextjs-developer**            | Full-stack React apps                          |
 | PHP                | **php-pro**                     | Web development, APIs                          |
 | Python             | **python-pro**                  | General purpose, data science                  |
@@ -231,6 +238,12 @@ Vue.js framework specialist mastering the Composition API, reactivity system, an
 
 - **elixir-expert** for fault-tolerant distributed systems
 - **elixir-expert** + Phoenix LiveView for real-time web apps
+
+**Formal Verification & Theorem Proving:**
+
+- **lean-specialist** for mathematical formalization
+- **lean-specialist** for verified software development
+- **lean-specialist** + **rust-engineer** for verified systems
 
 ## Getting Started
 
