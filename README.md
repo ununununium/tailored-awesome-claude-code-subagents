@@ -441,6 +441,8 @@ cp -r tools/subagent-catalog ~/.claude/commands/
 
 If you're using MCP servers with these agents, feel free to add them here.
 
+- [**NotFair**](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live data through [Google Ads MCP](https://github.com/nowork-studio/NotFair/tree/main/google-ads), [Meta Ads MCP](https://github.com/nowork-studio/NotFair/tree/main/meta-ads), [Google Search Console MCP, and Google Analytics (GA4) MCP](https://github.com/nowork-studio/NotFair/tree/main/seo). Covers site analysis, keyword research, meta tags, schema markup, wasted-spend detection, and creative fatigue analysis.
+
 ## 🤝 Contributing
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
